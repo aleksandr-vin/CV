@@ -1,0 +1,121 @@
+%
+% CV for Engineering Manager positions
+%
+\documentclass[letterpaper, 11pt]{article}
+\usepackage[left=1in, right=1in, top=1in, bottom=1in]{geometry}
+\usepackage{fancyhdr}    % For footers
+\usepackage{titlesec}    % For custom section headings
+\usepackage{url}         % For url styles
+\usepackage{hyperref}    % For hyperlinks
+\usepackage{xcolor}      % For custom colors
+\usepackage{graphicx}    % For importing graphics
+\usepackage{wrapfig}     % For text wrapping around figures
+\usepackage{enumitem}    % For customization of list environments
+
+% Page Style Setup
+\pagestyle{fancy}
+\fancyhf{}  % Clear header and footer
+\renewcommand{\headrulewidth}{0pt}  % Remove the default line from header
+\renewcommand{\footrulewidth}{0.5pt}  % Add a line above the footer
+
+% Header Content
+\lhead{}
+% \rhead{\href{\cvrepo tree/\cvversion}{\url{\cvrepo tree/\cvversion}}}
+
+% Footer Content
+\lfoot{\cvdate}
+\cfoot{}
+\rfoot{\thepage}
+
+
+% Define custom colors
+\definecolor{linkcolor}{rgb}{0.1, 0.1, 0.8}
+
+% Set hyperlink colors
+\hypersetup{
+    colorlinks=true,
+    urlcolor=linkcolor
+}
+
+\setlist[itemize]{leftmargin=1.5em}
+
+% Formatting for sections and subsections
+\titleformat{\section}
+  {\normalfont\Large\bfseries}{\thesection}{1em}{}
+  [\titlerule]
+\titleformat{\subsection}
+  {\normalfont\large\bfseries}{\thesubsection}{1em}{}
+  [\color{gray!50}\titlerule]
+
+\begin{document}
+
+\noindent
+\begin{minipage}[t]{0.65\textwidth}
+  % Left column content goes here
+
+  \textbf{\Huge Aleksandr Vinokurov}
+
+  \vspace{1.7em}
+
+  \begin{tabular}{@{\hspace{1.5em}}l}
+    \href{tel:+31613018394}{\url{+31(6)13018394}} \\
+    \href{mailto:dev@aleksandr.vin}{\url{dev@aleksandr.vin}} \\
+    \href{https://linkedin.com/in/aleksandrvin}{\url{linkedin.com/in/aleksandrvin}} \\
+    \href{https://github.com/aleksandr-vin}{\url{github.com/aleksandr-vin}} \\
+    % \href{https://aleksandr.vin}{\url{https://aleksandr.vin}}
+  \end{tabular}
+
+  \vspace{1.6em}
+
+  \noindent\parbox{\linewidth}{\raggedright\textbf{\Large Engineering Manager / Technical Lead}}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.27\textwidth}
+  % Right column content goes here
+  % This is where you put your photo.
+  \vspace{-5ex} % Adjust this value as needed
+  \includegraphics[width=\linewidth]{me.jpg}
+\end{minipage}
+
+
+% Space between the header and the section title
+% \vspace{1em}
+
+\subsection*{About}
+
+Engineering leader with 20+ years in backend and platform engineering (Scala/JVM, Python) and 8+ years as Team Lead / Technical Lead at VEON, StackState, KLM and ABN AMRO.
+Took products from PoC to production and launched new services from scratch: gathering requirements, choosing the technical approach and building the team around it.
+Led and mentored engineers of different seniority levels and backgrounds, across backend, frontend and mobile.
+Own engineering standards: CI/CD, code review, testing, versioning and release policies, technical debt and observability.
+Build products with AI (LLM-powered bot framework, ML serving at 100M+ requests/day) and develop with AI daily: Claude Code with oh-my-claudecode multi-agent orchestration, custom MCP servers for multiple services, and currently designing an AI-driven SDLC for my lab to keep engineering practices consistent across multiple projects.
+Studied InfoSec and cryptography. Native Russian, fluent English.
+
+\input{skills-em}
+
+\input{work}
+
+\input{certs}
+
+\input{edu}
+
+% \input{startup-and-personal-projects}
+
+% \input{opensource}
+
+% \vspace{5em}
+% % \vfill % This pushes the contact info to the bottom of the page. Remove if unnecessary.
+% \hrule
+% \vspace{1em}
+
+% \noindent
+% \textbf{Contact Information:}
+
+% \vspace{1em}
+
+% \begin{tabular}{ll}
+%   \textbf{Phone:} & \href{tel:+31613018394}{\url{+31(6)13018394}} \\
+%   \textbf{Email:} & \href{mailto:dev@aleksandr.vin}{\url{dev@aleksandr.vin}} \\
+%   \textbf{LinkedIn:} & \href{https://linkedin.com/in/aleksandrvin}{\url{linkedin.com/in/aleksandrvin}} \\
+%   \textbf{GitHub:} & \href{https://github.com/aleksandr-vin}{\url{github.com/aleksandr-vin}}
+% \end{tabular}
+
+\end{document}

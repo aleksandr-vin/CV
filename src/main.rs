@@ -109,6 +109,7 @@ fn main() {
     "work---2020-aug--2021-aug---ing.tex",
     "work---2021-aug--2023-dec---klm.tex",
     "work---2024-apr--2026-mar---abnamro.tex",
+    "work---2026-jun--now---booking.tex",
     "personal-projects-content.tex",
     "personal-projects.tex",
     "opensource.tex",
@@ -116,11 +117,13 @@ fn main() {
     "startup.tex",
     "startup-and-personal-projects.tex",
     "skills.tex",
+    "skills-em.tex",
     "certs.tex",
     "edu.tex",
     "work.tex",
     "cv-for-e.tex",
     "cv-for-s.tex",
+    "cv-for-em.tex",
     "letter.tex",
     "me.jpg"; {
     resize_image(0.40);

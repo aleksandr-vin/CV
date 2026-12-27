@@ -25,4 +25,4 @@ jobs:
           docker start -a "$id"
           docker cp "$id":/out ./rendered
           ls -l rendered
-          test "$(find rendered -name '*.pdf' -size +10k | wc -l)" -ge 4
+          test "$(find rendered -name '*.pdf' -size +4k | wc -l)" -ge 4

@@ -1,0 +1,28 @@
+# The product is the set of PDFs, so the check is to build the image and render them.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  render:
+    name: Build image and render the CVs
+    runs-on: ${{ github.ref == 'refs/heads/main' && 'pumpking-main' || startsWith(github.head_ref || github.ref_name, 'renovate/') && 'pumpking-bulk' || 'pumpking-pr' }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build
+        run: docker build --tag cv-ci:${{ github.run_id }} .
+
+      - name: Render and check the PDFs
+        run: |
+          set -eu
+          id=$(docker create cv-ci:${{ github.run_id }} s e em letter)
+          trap 'docker rm -f "$id" >/dev/null; docker rmi -f cv-ci:${{ github.run_id }} >/dev/null' EXIT
+          docker start -a "$id"
+          docker cp "$id":/out ./rendered
+          ls -l rendered
+          test "$(find rendered -name '*.pdf' -size +4k | wc -l)" -ge 4
